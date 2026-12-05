@@ -1,0 +1,6 @@
+{
+  "name": "Nokia Snake",
+  "description": "Retro Nokia 3310 monochrome LCD Snake game branded for Sabu Talavar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

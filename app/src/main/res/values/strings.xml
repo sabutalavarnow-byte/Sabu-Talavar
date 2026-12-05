@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">Nokia Snake</string>
+    <string name="brand_name">SABU TALAVAR</string>
+    <string name="device_badge">NOKIA 3310</string>
+    <string name="welcome_title">NOKIA SNAKE GAME</string>
+    <string name="welcome_subtitle">CLASSIC LCD EDITION</string>
+    <string name="play_game">PLAY GAME</string>
+    <string name="score_label">SCORE: %1$d</string>
+    <string name="high_score_label">HIGH SCORE: %1$d</string>
+    <string name="level_label">SPD %1$d</string>
+    <string name="game_over_title">GAME OVER</string>
+    <string name="your_score_label">YOUR SCORE</string>
+    <string name="new_record_label">NEW RECORD!</string>
+    <string name="play_again">PLAY AGAIN</string>
+    <string name="main_menu">MENU</string>
+    <string name="pause_label">PAUSE</string>
+    <string name="resume_label">RESUME</string>
+    <string name="restart_label">RESTART</string>
+    <string name="paused_banner">PAUSED</string>
+    <string name="sound_on">SFX ON</string>
+    <string name="sound_off">MUTED</string>
+    <string name="dir_up">UP</string>
+    <string name="dir_down">DOWN</string>
+    <string name="dir_left">LEFT</string>
+    <string name="dir_right">RIGHT</string>
+    <string name="swipe_hint">SWIPE LCD OR USE D-PAD</string>
+    <string name="avatar_content_desc">Sabu Talavar portrait</string>
+    <string name="cd_sound_toggle">Toggle sound effects</string>
+    <string name="cd_pause_toggle">Pause or resume game</string>
+    <string name="cd_restart">Restart game</string>
+    <string name="cd_dpad_up">Move snake up</string>
+    <string name="cd_dpad_down">Move snake down</string>
+    <string name="cd_dpad_left">Move snake left</string>
+    <string name="cd_dpad_right">Move snake right</string>
+</resources>
